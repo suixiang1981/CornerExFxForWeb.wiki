@@ -20,4 +20,12 @@ Corner ExFx for Web(适用于Web的版本)面向Web及跨平台技术体系，�
 5. 安装Debugger for Chrome扩展
 6. 安装Live Server扩展（可选）
 
+## 1.安装Visual Studio Code
+Visual Studio Code是我们推荐的开发工具。它完全免费。
+访问[https://visualstudio.microsoft.com/zh-hans/downloads/](https://visualstudio.microsoft.com/zh-hans/downloads/)，下载安装程序安装。
+
+## 2.安装npm
+npm是安装TypeScript及其它扩展包所需要的包管理器。它包含在Node.js中。
+访问[https://nodejs.org/en/](https://nodejs.org/en/)，下载安装程序安装。
+
 ![安装TypeScript](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85TypeScript.png?raw=true)
