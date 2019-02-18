@@ -42,4 +42,5 @@ npm是安装TypeScript及其它扩展包所需要的包管理器。它包含在N
 
 ## 5.安装Debugger for Chrome扩展
 Debugger for Chrome是能够在Chrome（谷歌浏览器）中使用的调试器。在调试模式时，通过Chrome访问服务允许前端应用程序时，可在Visual Studio Code中设置断点。  
-在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问扩展，在搜索框中输入“chrome”访问商店，搜索并找到“Debugger for Chrome”，点击“安装”按钮安装。
+在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问扩展，在搜索框中输入“chrome”访问商店，搜索并找到“Debugger for Chrome”，点击“安装”按钮安装。  
+![安装Debugger for Chrome扩展](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85Debugger%20for%20Chrome%E6%89%A9%E5%B1%95.png?raw=true)
