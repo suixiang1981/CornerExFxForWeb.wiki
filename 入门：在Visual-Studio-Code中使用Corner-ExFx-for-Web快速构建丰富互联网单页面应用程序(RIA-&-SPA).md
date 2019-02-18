@@ -7,6 +7,9 @@ Corner ExFx for Web(适用于Web的版本)面向Web及跨平台技术体系，�
 * 前后端完全分离：允许在HTML中基于标签布局Corner ExFx容器、组件及您的自定义组件；
 * 模块化：Corner ExFx for Web基于AMD标准构建。
 * 快速绑定：可实现从HTML/XML到组件的快速数据绑定。
+* 符合标准的界面：组件配色、样式、外观及转场动画完全符合Material Design（材料设计语言）规范。
 * MVC及MVVM支持：结合Corner ExFx for Node.js或其它符合标准的Web服务，可实现MVC及MVVM架构应用程序。
 
 您可以在任何Web项目中使用Corner ExFx for Web。对于新建的Web项目，我们推荐使用完全免费的Visual Studio Code作为开发工具。此文档介绍如何在Microsoft Windows 10(微软视窗10操作系统)中使用Visual Studio Code及Corner ExFx for Web进行开发。
+
+![安装TypeScript](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85TypeScript.png?raw=true)
