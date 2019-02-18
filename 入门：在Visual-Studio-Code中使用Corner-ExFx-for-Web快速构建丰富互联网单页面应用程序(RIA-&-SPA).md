@@ -36,5 +36,9 @@ npm是安装TypeScript及其它扩展包所需要的包管理器。它包含在N
 
 ## 4.安装Chinese (Simplified) Language Pack for Visual Studio Code扩展（可选）
 点击“开始菜单”->“Visual Studio Code”->“Visual Studio Code”启动Visual Studio Code。通过安装Chinese (Simplified) Language Pack for Visual Studio Code扩展实现Visual Studio Code的简体中文界面显示。  
-在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问Extensions(扩展)，在搜索框中输入“chinese”访问Marketplace(商店)，搜索并找到“Chinese (Simplified) Language Pack for Visual Studio Code”，点击“Install”按钮安装。安装完成后，需要重新启动Visual Studio Code。
+在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问Extensions(扩展)，在搜索框中输入“chinese”访问Marketplace(商店)，搜索并找到“Chinese (Simplified) Language Pack for Visual Studio Code”，点击“Install（安装）”按钮安装。安装完成后，需要重新启动Visual Studio Code。
 ![安装Chinese (Simplified) Language Pack for Visual Studio Code扩展](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85Chinese%20(Simplified)%20Language%20Pack%20for%20Visual%20Studio%20Code%E6%89%A9%E5%B1%95.png?raw=true)
+
+## 5.安装Debugger for Chrome扩展
+Debugger for Chrome是能够在Chrome（谷歌浏览器）中使用的调试器。在调试模式时，通过Chrome访问服务允许前端应用程序时，可在Visual Studio Code中设置断点。  
+在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问扩展，在搜索框中输入“chrome”访问商店，搜索并找到“Debugger for Chrome”，点击“安装”按钮安装。
