@@ -20,7 +20,7 @@ Corner ExFx for Web(适用于Web的版本)面向Web及跨平台技术体系，�
 4. 安装Chinese (Simplified) Language Pack for Visual Studio Code扩展（可选）
 5. 安装Debugger for Chrome扩展
 6. 安装Live Server扩展（可选）
-7. 安装Chrome
+7. 安装Chrome（谷歌浏览器）
 
 ## 1.安装Visual Studio Code
 Visual Studio Code是我们推荐的开发工具。它完全免费。
@@ -51,7 +51,7 @@ Debugger for Chrome是能够在Chrome（谷歌浏览器）中使用的调试器�
 在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问“扩展”，在搜索框中输入“Live Server”访问“商店”，搜索并找到“Live Server”，点击“安装”按钮安装。安装完成后，需要重新启动Visual Studio Code。
 ![安装Live Server扩展](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85Live%20Server%E6%89%A9%E5%B1%95.png?raw=true)
 
-## 7.安装Chrome
+## 7.安装Chrome（谷歌浏览器）
 Chrome(谷歌浏览器)是运行、调试现代Web程序的最佳工具。  
 访问[https://www.google.cn/chrome/](https://www.google.cn/chrome/)，下载安装程序安装。
 
@@ -66,3 +66,8 @@ Chrome(谷歌浏览器)是运行、调试现代Web程序的最佳工具。
 ## 1.从GitHub获取Corner ExFx for Web及基本示例应用程序（Hello World）
 使用浏览器访问Corner ExFx for Web在GitHub上的托管地址[https://github.com/suixiang1981/CornerExFxForWeb](https://github.com/suixiang1981/CornerExFxForWeb)，点击“Code（代码）”选项卡，点击“Clone or download（克隆或下载）”按钮，在弹出的菜单中选择“download ZIP（下载ZIP压缩文件夹）”按钮下载包含最新Corner ExFx for Web的示例应用程序。
 ![从GitHub获取Corner ExFx for Web及基本示例应用程序（Hello World）](https://github.com/suixiang1981/WikiImages/blob/master/%E8%8E%B7%E5%8F%96CornerExFxForWeb.png?raw=true)
+
+## 2.组织项目文件夹
+在心仪的位置创建项目文件夹。文件夹名即项目名。将下载的压缩文件夹中“CornerExFxForWeb-master”文件夹的内容全部复制到项目文件夹中。  
+示例应用程序中已经包含面向TypeScript的声明文件（.d.ts）、编译配置文件（tsconfig.json），面向Visual Studio Code及Debugger for Chrome扩展的调试配置文件（launch.json）。
+## 3.
