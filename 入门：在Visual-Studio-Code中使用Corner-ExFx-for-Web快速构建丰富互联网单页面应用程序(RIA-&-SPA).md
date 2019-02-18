@@ -29,7 +29,11 @@ npm是安装TypeScript及其它扩展包所需要的包管理器。它包含在N
 访问[https://nodejs.org/en/](https://nodejs.org/en/)，下载安装程序安装。
 
 ## 3.安装TypeScript
-在Windows中，点击开始菜单->Windows系统->命令提示符，启动命令行工具，输入以下指令使用npm安装TypeScript。  
+在Windows中，点击“开始菜单”->“Windows系统”->“命令提示符”，启动命令行工具，输入以下指令使用npm安装TypeScript。  
 `npm install -g typescript`  
 
 ![安装TypeScript](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85TypeScript.png?raw=true)
+
+## 4.安装Chinese (Simplified) Language Pack for Visual Studio Code扩展（可选）
+点击“开始菜单”->“Visual Studio Code”->“Visual Studio Code”启动Visual Studio Code。通过安装Chinese (Simplified) Language Pack for Visual Studio Code扩展实现Visual Studio Code的简体中文界面显示。  
+在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问Extensions(扩展)，在搜索框中输入“chinese”访问Marketplace(商店)，搜索并找到“Chinese (Simplified) Language Pack for Visual Studio Code”，点击“Install”按钮安装。安装完成后，需要重新启动Visual Studio Code。
