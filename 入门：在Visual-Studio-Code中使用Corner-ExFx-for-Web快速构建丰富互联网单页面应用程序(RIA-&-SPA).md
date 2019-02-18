@@ -2,7 +2,9 @@
 Corner ExFx(Corner Express Formework 凯纳敏捷框架)是基于Java Script的前后端统一的敏捷开发框架体系。
 Corner ExFx for Web(适用于Web的版本)面向Web及跨平台技术体系，提供基于组件的前端快速开发体验。
 
-* Corner ExFx for Web是免费的；
-* Corner ExFx 全面支持Type Script；
-* 快速实现页面布局：允许在HTML中基于带有特殊ClassName的标签布局Corner ExFx容器、组件及您的自定义组件；
-* 快速
+* 免费：Corner ExFx for Web及基本组件集是免费的（一些商业组件除外）；
+* 支持面向大型应用的开发：Corner ExFx 全面支持Type Script；
+* 前后端完全分离：允许在HTML中基于标签布局Corner ExFx容器、组件及您的自定义组件；
+* 模块化：Corner ExFx for Web基于AMD标准构建。
+
+您可以在任何Web项目中使用Corner ExFx for Web。对于新建的Web项目，我们推荐使用完全免费的Visual Studio Code作为开发工具。此文档介绍如何在Microsoft Windows 10(微软视窗10操作系统)中使用Visual Studio Code及Corner ExFx for Web进行开发。
