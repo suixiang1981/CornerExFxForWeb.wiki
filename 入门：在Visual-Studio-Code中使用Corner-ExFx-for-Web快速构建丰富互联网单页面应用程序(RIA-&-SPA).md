@@ -28,4 +28,7 @@ Visual Studio Code是我们推荐的开发工具。它完全免费。
 npm是安装TypeScript及其它扩展包所需要的包管理器。它包含在Node.js中。
 访问[https://nodejs.org/en/](https://nodejs.org/en/)，下载安装程序安装。
 
+## 3.安装TypeScript
+在Windows中，点击开始菜单->Windows系统->命令提示符，启动命令行工具，输入以下指令使用npm安装TypeScript。
+> npm install -g typescript
 ![安装TypeScript](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85TypeScript.png?raw=true)
