@@ -13,13 +13,14 @@ Corner ExFx for Web(适用于Web的版本)面向Web及跨平台技术体系，�
 
 您可以在任何Web项目中使用Corner ExFx for Web。对于新建的Web项目，我们推荐使用完全免费的Visual Studio Code作为开发工具。此文档介绍如何在Microsoft Windows 10(微软视窗10操作系统)中使用Visual Studio Code及Corner ExFx for Web进行开发。
 
-# 开发工具的安装
+# 安装开发工具
 1. 安装Visual Studio Code
 2. 安装npm（Node.js）
 3. 安装TypeScript
 4. 安装Chinese (Simplified) Language Pack for Visual Studio Code扩展（可选）
 5. 安装Debugger for Chrome扩展
 6. 安装Live Server扩展（可选）
+7. 安装Chrome
 
 ## 1.安装Visual Studio Code
 Visual Studio Code是我们推荐的开发工具。它完全免费。
@@ -49,3 +50,9 @@ Debugger for Chrome是能够在Chrome（谷歌浏览器）中使用的调试器�
 实际上，您可以在IIS(Internet Information Services 互联网信息服务)、Apache Tomcat等任何标准Web服务中间件中部署包含Corner ExFx的应用程序。在进行纯前端开发时，我们还可以通过Visual Studio的Live Server扩展进行快速部署和调试。  
 在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问扩展，在搜索框中输入“Live Server”访问商店，搜索并找到“Live Server”，点击“安装”按钮安装。安装完成后，需要重新启动Visual Studio Code。
 ![安装Live Server扩展](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85Live%20Server%E6%89%A9%E5%B1%95.png?raw=true)
+
+## 7.安装Chrome
+Chrome(谷歌浏览器)是运行、调试现代Web程序的最佳工具。  
+访问[https://www.google.cn/chrome/](https://www.google.cn/chrome/)，下载安装程序安装。
+
+#创建基于Corner ExFx的Web应用程序
