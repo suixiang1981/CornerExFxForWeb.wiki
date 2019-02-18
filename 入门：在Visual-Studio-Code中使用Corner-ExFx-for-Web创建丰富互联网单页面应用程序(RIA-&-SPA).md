@@ -1,6 +1,6 @@
 注意：相关产品正在完善，文档内容可能随时被修改。
 # 简述
-Corner ExFx(Corner Express Formework 凯纳敏捷框架)是基于Java Script的前后端统一的敏捷开发框架体系。
+Corner ExFx(Corner Express Framework 凯纳敏捷框架)是基于Java Script的前后端统一的敏捷开发框架体系。
 Corner ExFx for Web(适用于Web的版本)面向Web及跨平台技术体系，提供基于组件的前端快速开发体验。
 
 * 免费：Corner ExFx for Web及基本组件集是免费的（一些商业组件除外）；
