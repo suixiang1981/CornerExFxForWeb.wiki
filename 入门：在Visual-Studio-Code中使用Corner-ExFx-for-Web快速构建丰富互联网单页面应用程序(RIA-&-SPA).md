@@ -65,3 +65,4 @@ Chrome(谷歌浏览器)是运行、调试现代Web程序的最佳工具。
 
 ## 1.从GitHub获取Corner ExFx for Web及基本示例应用程序（Hello World）
 使用浏览器访问Corner ExFx for Web在GitHub上的托管地址[https://github.com/suixiang1981/CornerExFxForWeb](https://github.com/suixiang1981/CornerExFxForWeb)，点击“Code（代码）”选项卡，点击“Clone or download（克隆或下载）”按钮，在弹出的菜单中选择“download ZIP（下载ZIP压缩文件夹）”按钮下载包含最新Corner ExFx for Web的示例应用程序。
+![从GitHub获取Corner ExFx for Web及基本示例应用程序（Hello World）](https://github.com/suixiang1981/WikiImages/blob/master/%E8%8E%B7%E5%8F%96CornerExFxForWeb.png?raw=true)
