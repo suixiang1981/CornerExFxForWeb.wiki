@@ -62,3 +62,6 @@ Chrome(谷歌浏览器)是运行、调试现代Web程序的最佳工具。
 4. 运行“tsc:监视 - tsconfig.json”任务
 5. 启动Live Server服务部署示例应用程序
 6. 调试并修改代码
+
+## 1.从GitHub获取Corner ExFx for Web及基本示例应用程序（Hello World）
+使用浏览器访问Corner ExFx for Web在GitHub上的托管地址[https://github.com/suixiang1981/CornerExFxForWeb](https://github.com/suixiang1981/CornerExFxForWeb)，点击“Code（代码）”选项卡，点击“Clone or download（克隆或下载）”按钮，在弹出的菜单中选择“download ZIP（下载ZIP压缩文件夹）”按钮下载包含最新Corner ExFx for Web的示例应用程序。
