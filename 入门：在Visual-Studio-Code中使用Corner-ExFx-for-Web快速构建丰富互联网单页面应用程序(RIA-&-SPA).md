@@ -38,21 +38,27 @@ npm是安装TypeScript及其它扩展包所需要的包管理器。它包含在N
 
 ## 4.安装Chinese (Simplified) Language Pack for Visual Studio Code扩展（可选）
 点击“开始菜单”->“Visual Studio Code”->“Visual Studio Code”启动Visual Studio Code。通过安装Chinese (Simplified) Language Pack for Visual Studio Code扩展实现Visual Studio Code的简体中文界面显示。  
-在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问Extensions(扩展)，在搜索框中输入“chinese”访问Marketplace(商店)，搜索并找到“Chinese (Simplified) Language Pack for Visual Studio Code”，点击“Install（安装）”按钮安装。安装完成后，需要重新启动Visual Studio Code。
+在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问“Extensions(扩展)”，在搜索框中输入“chinese”访问“Marketplace(商店)”，搜索并找到“Chinese (Simplified) Language Pack for Visual Studio Code”，点击“Install（安装）”按钮安装。安装完成后，需要重新启动Visual Studio Code。
 ![安装Chinese (Simplified) Language Pack for Visual Studio Code扩展](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85Chinese%20(Simplified)%20Language%20Pack%20for%20Visual%20Studio%20Code%E6%89%A9%E5%B1%95.png?raw=true)
 
 ## 5.安装Debugger for Chrome扩展
 Debugger for Chrome是能够在Chrome（谷歌浏览器）中使用的调试器。在调试模式时，通过Chrome访问服务运行前端应用程序时，可在Visual Studio Code中设置断点。  
-在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问扩展，在搜索框中输入“chrome”访问商店，搜索并找到“Debugger for Chrome”，点击“安装”按钮安装。  
+在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问“扩展”，在搜索框中输入“chrome”访问“商店”，搜索并找到“Debugger for Chrome”，点击“安装”按钮安装。  
 ![安装Debugger for Chrome扩展](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85Debugger%20for%20Chrome%E6%89%A9%E5%B1%95.png?raw=true)
 
 ## 6.安装Live Server扩展（可选）
 实际上，您可以在IIS(Internet Information Services 互联网信息服务)、Apache Tomcat等任何标准Web服务中间件中部署包含Corner ExFx的应用程序。在进行纯前端开发时，我们还可以通过Visual Studio的Live Server扩展进行快速部署和调试。  
-在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问扩展，在搜索框中输入“Live Server”访问商店，搜索并找到“Live Server”，点击“安装”按钮安装。安装完成后，需要重新启动Visual Studio Code。
+在Visual Studio Code中使用快捷键“Ctrl+Shift+X”访问“扩展”，在搜索框中输入“Live Server”访问“商店”，搜索并找到“Live Server”，点击“安装”按钮安装。安装完成后，需要重新启动Visual Studio Code。
 ![安装Live Server扩展](https://github.com/suixiang1981/WikiImages/blob/master/%E5%AE%89%E8%A3%85Live%20Server%E6%89%A9%E5%B1%95.png?raw=true)
 
 ## 7.安装Chrome
 Chrome(谷歌浏览器)是运行、调试现代Web程序的最佳工具。  
 访问[https://www.google.cn/chrome/](https://www.google.cn/chrome/)，下载安装程序安装。
 
-#创建基于Corner ExFx的Web应用程序
+# 开发基于Corner ExFx的Web应用程序
+1. 从GitHub获取Corner ExFx for Web及基本示例应用程序（Hello World）
+2. 组织项目文件夹
+3. 使用Visual Studio Code打开项目
+4. 运行“tsc:监视 - tsconfig.json”任务
+5. 启动Live Server服务部署示例应用程序
+6. 调试并修改代码
