@@ -4,4 +4,5 @@ Corner ExFx for Web(适用于Web的版本)面向Web及跨平台技术体系，�
 
 * Corner ExFx for Web是免费的；
 * Corner ExFx 全面支持Type Script；
-* 可在HTML中使用ClassName在页面中快速布局Corner ExFx组件及您的自定义组件。
+* 快速实现页面布局：允许在HTML中基于带有特殊ClassName的标签布局Corner ExFx容器、组件及您的自定义组件；
+* 快速
