@@ -70,4 +70,12 @@ Chrome(谷歌浏览器)是运行、调试现代Web程序的最佳工具。
 ## 2.组织项目文件夹
 在心仪的位置创建项目文件夹。文件夹名即项目名。将下载的压缩文件夹中“CornerExFxForWeb-master”文件夹的内容全部复制到项目文件夹中。  
 示例应用程序中已经包含面向TypeScript的声明文件（.d.ts）、编译配置文件（tsconfig.json），面向Visual Studio Code及Debugger for Chrome扩展的调试配置文件（launch.json）。
-## 3.
+## 3.使用Visual Studio Code打开项目
+在Visual Studio Code中，使用“文件->打开文件夹”菜单打开刚刚创建的项目文件夹。
+## 4.运行“tsc:监视 - tsconfig.json”任务
+在Visual Studio Code中，使用“终端->运行任务”菜单打开任务对话框，选择“tsc:监视 - tsconfig.json”任务实现对项目修改内容的实时编译。
+## 5.启动Live Server服务部署示例应用程序
+在Visual Studio Code中，点击状态栏右侧的“Go Live”按钮启动Live Server服务。默认情况下，Live Server服务会将项目文件夹作为主目录发布到localhost的5500端口上。
+## 6.调试并修改代码
+在Visual Studio Code中浏览/修改代码，并按F5启动Chrome（谷歌浏览器）进入调试模式。
+
